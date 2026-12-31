@@ -6,6 +6,12 @@ Course project for SENG 330, OSTİM Technical University. Built by a Scrum team 
 
 > The listed businesses and their first reviews are fictional. The app takes no payments.
 
+## Screenshots
+
+| Home screen | Booking receipt |
+|---|---|
+| <img src="docs/images/home.jpg" alt="Bookly home screen with search, categories and a business card" width="280"> | <img src="docs/images/receipt.jpg" alt="Receipt of a confirmed booking with date, time, service and price" width="440"> |
+
 ## Features
 
 - **Customers** search businesses, book, reschedule or cancel, message the business, and review a visit once it has taken place.
@@ -31,9 +37,9 @@ Course project for SENG 330, OSTİM Technical University. Built by a Scrum team 
 | Storage | JSON file (`db.json`) |
 | Tests | Node.js built-in test runner |
 
-```
-Expo / React Native Web  --JSON + Bearer token-->  Express REST API  -->  db.json
-```
+## Architecture
+
+![Client-server architecture: the Expo client calls the Express REST API, which handles authorization and stores data in db.json](docs/images/architecture.png)
 
 ## Run locally
 
